@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\singer\\source\\repos\\consoleapp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\singer\\source\\repos\\consoleapp1\\consoleapp1\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\singer\\source\\repos\\consoleapp1\\consoleapp1\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\singer\\source\\repos\\consoleapp1\\consoleapp1\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\singer\\source\\repos\\consoleapp1\\consoleapp1\\utility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\utility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\singer\\source\\repos\\consoleapp1\\consoleapp1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\singer\\source\\repos\\consoleapp1\\consoleapp1\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\singer\\source\\repos\\consoleapp1\\consoleapp1\\parent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\parent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\singer\\source\\repos\\consoleapp1\\consoleapp1\\enums\\weekdays.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF0C32-A549-4E45-9F2C-1945E03D278B}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\enums\\weekdays.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Helper.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Helper.cs",
+              "ToolTip": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Helper.cs",
+              "RelativeToolTip": "ConsoleApp1\\Helper.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T00:36:13.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Circle.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Circle.cs",
+              "ToolTip": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Circle.cs",
+              "RelativeToolTip": "ConsoleApp1\\Circle.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwCwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T00:19:17.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Rectangle.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Rectangle.cs",
+              "ToolTip": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Rectangle.cs",
+              "RelativeToolTip": "ConsoleApp1\\Rectangle.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAABUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T00:14:42.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Employee.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Employee.cs",
+              "ToolTip": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Employee.cs",
+              "RelativeToolTip": "ConsoleApp1\\Employee.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAkwDEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T23:48:09.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Utility.cs",
+              "DocumentMoniker": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Utility.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Utility.cs",
+              "ToolTip": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Utility.cs",
+              "RelativeToolTip": "ConsoleApp1\\Utility.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwBcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T23:37:19.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Parent.cs",
+              "DocumentMoniker": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Parent.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Parent.cs",
+              "ToolTip": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Parent.cs",
+              "RelativeToolTip": "ConsoleApp1\\Parent.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA6wBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T23:28:50.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Weekdays.cs",
+              "DocumentMoniker": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Enums\\Weekdays.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Enums\\Weekdays.cs",
+              "ToolTip": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Enums\\Weekdays.cs",
+              "RelativeToolTip": "ConsoleApp1\\Enums\\Weekdays.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T23:21:35.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Person.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Person.cs",
+              "ToolTip": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Person.cs",
+              "RelativeToolTip": "ConsoleApp1\\Person.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAsAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T23:19:13.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\Singer\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Program.cs*",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs*",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAcwJgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T22:50:50.21Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
